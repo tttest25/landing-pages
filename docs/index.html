@@ -3,14 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Одностраничные сайты</title>
+  <meta name="theme-color" content="#f8f7f1">
+  <meta name="description" content="Каталог проектов инженерного дневника eam: истории, фотографии, документы и 3D-модели.">
+  <title>Каталог проектов — eam</title>
+  <link rel="stylesheet" href="./catalog.css">
 </head>
 <body>
-  <main>
-    <h1>Одностраничные сайты</h1>
-    <ul>
-      <li><a href="./ups-rack/">Стойка для ИБП и двух АКБ: от идеи до реализации</a></li>
-    </ul>
+  <a class="skip" href="#projects">К проектам</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="./"><strong>eam</strong><span>Инженерный дневник</span></a>
+      <nav aria-label="Навигация по каталогу"><a href="#projects">Проекты</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="meta">Инженерный дневник</p>
+      <h1>Каталог <em>проектов</em></h1>
+      <p class="lead">От первых замеров до готовых работ. Здесь собраны истории проектов, фотографии, чертежи и 3D-модели.</p>
+    </div>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Опубликованные проекты</h2>
+      <article class="project">
+        <div class="project-copy">
+          <p class="project-date">Добавлено <time datetime="2026-12-11">11 декабря 2026</time></p>
+          <h3><a href="./ups-rack/">Стойка для ИБП и двух АКБ: от идеи до реализации</a></h3>
+          <p>Как разместить ИБП Hiden и два аккумулятора в узкой нише. В дневнике — замеры, фотографии сборки, альбом чертежей и интерактивная модель для сравнения с готовой стойкой.</p>
+          <a class="primary" href="./ups-rack/">Открыть проект <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="preview">
+          <img src="./ups-rack/01_installed.png" alt="Рендер стойки в нише с ИБП и двумя аккумуляторами">
+          <figcaption>Рендер финальной модели</figcaption>
+        </figure>
+      </article>
+    </section>
   </main>
+  <footer class="foot">
+    <div class="wrap bar">
+      <span><strong>eam</strong> / Инженерный дневник</span>
+      <a href="#">К началу ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
