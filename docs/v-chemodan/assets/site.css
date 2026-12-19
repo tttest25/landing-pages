@@ -1,0 +1,87 @@
+@font-face{font-family:Manrope;src:url(Manrope_400Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(Manrope_700Bold.ttf);font-weight:700;font-display:swap}
+:root{--ink:#172e29;--paper:#f6f5ee;--rule:#c9cfc5;--rust:#aa4218;--green:#18483f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 Manrope,Arial,sans-serif}
+.wrap{width:min(90%,1320px);margin-inline:auto}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--rust)}
+a:focus-visible,button:focus-visible{outline:3px solid #d9682e;outline-offset:4px}
+header,footer,.brand,nav,.actions,.button,figcaption,.switch,.downloads a,.modes a{display:flex;align-items:center}
+header,footer,figcaption,.downloads a,.modes a{justify-content:space-between}
+header{height:88px;border-bottom:1px solid var(--rule)}
+header a,footer a,.actions a,.button,.modes a,.downloads a{text-decoration:none;font-weight:700}
+.brand{font-size:23px;letter-spacing:-.06em;gap:12px}
+nav{gap:clamp(20px,3vw,54px);font-size:15px}
+.hero,.section,.split{display:grid;align-items:center;gap:5%}
+.hero{grid-template-columns:39% 56%;padding-block:clamp(50px,5.6vw,90px)}
+.eyebrow{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.105em;font:700 13px/1.4 monospace;color:var(--rust);margin:0 0 20px}
+.eyebrow:before{content:"";width:31px;height:3px;background:#df723a}
+h1,h2{margin:0;font-weight:700;line-height:1.07;letter-spacing:-.063em;text-wrap:balance}
+h1{font-size:clamp(44px,6.35vw,94px);white-space:nowrap;margin-left:-.045em}
+h2{font-size:clamp(32px,3.35vw,51px)}
+p{margin:1em 0;max-width:62ch}
+.lead{font-size:clamp(18px,1.58vw,24px);line-height:1.5;letter-spacing:-.022em;max-width:32ch;margin:26px 0 36px}
+.actions{flex-wrap:wrap;gap:16px 25px}
+.button,.textlink{font-size:15px;white-space:nowrap}
+.button{background:var(--green);color:white;padding:13px 20px;border-radius:8px;gap:22px;width:fit-content}
+.button:hover{background:#102e27;color:white}
+.button span,.textlink span,.modes span{font:400 21px/1.1 Arial}
+.textlink{border-bottom:1px solid currentColor;padding-block:4px}
+.photos{margin:0}
+.photos>a{display:block;overflow:hidden;border-radius:14px}
+.photos img{display:block;object-fit:cover;object-position:49% 53%;width:100%;height:auto;aspect-ratio:1.49}
+figcaption{padding-top:14px;font-size:14px;gap:8px}
+.switch{border:1px solid var(--rule);border-radius:24px;padding:3px}
+button{color:inherit;background:transparent;border:0;border-radius:22px;padding:6px 13px;font:700 13px Manrope,Arial,sans-serif;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:white}
+.section,.split{padding-block:clamp(52px,6vw,94px);grid-template-columns:39% 56%;align-items:start}
+.section{border-top:1px solid var(--rule)}
+.section h2{max-width:15ch}
+.story p{font-size:clamp(17px,1.4vw,20px);margin:0 0 1.1em}
+.story p:last-child{margin:0}
+.model{background:#163b35;color:#fffefa}
+.split{align-items:center}
+.model .eyebrow{color:#ffb684}
+.model p:not(.eyebrow){color:#dfebe4}
+.modes{margin-top:30px}
+.modes a,.downloads a{gap:14px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.modes a{border-color:#507169;font-size:16px}
+.modes a:hover{color:#ffc49c}
+.drawing{display:flex;align-items:center;background:white;border-radius:14px;padding:4% 2%}
+.drawing img{display:block;max-width:52%;height:auto}
+.drawing img+img{max-width:48%}
+.section .button{margin-top:27px}
+.downloads a{padding:18px 0;font-size:clamp(16px,1.48vw,21px);line-height:1.4}
+.downloads a:first-child{padding-top:4px}
+.downloads small{white-space:nowrap;color:var(--rust);font-size:14px}
+.print>div:last-child p{font-size:15px}
+footer{padding-block:30px;border-top:1px solid var(--rule);font-size:14px}
+@media(max-width:900px){
+ .hero,.section,.split{grid-template-columns:1fr;gap:30px}
+ .wrap{width:min(90%,700px)}
+ header{height:72px}
+ h1{font-size:min(14.8vw,90px)}
+ .lead{max-width:44ch;margin:19px 0 25px}
+ .photos img{aspect-ratio:16/9}
+ .section h2{max-width:none}
+ .actions{gap:14px 20px}
+ .eyebrow{margin-bottom:13px}
+}
+@media(max-width:560px){
+ header{height:auto;flex-wrap:wrap;padding:16px 0;gap:14px}
+ nav{width:100%;justify-content:space-between;font-size:14px}
+ .brand{font-size:21px;gap:8px}
+ .brand img{width:32px;height:32px}
+ .hero,.section,.split{padding-block:36px}
+ .section,.split{gap:21px}
+ .button,.textlink{font-size:14px}
+ .button{padding:12px 15px;gap:10px}
+ .actions{gap:12px}
+ .switch button{padding:6px 9px;font-size:12px}
+ figcaption,.downloads small,footer{font-size:12px}
+ .downloads a{font-size:15px}
+ .model p:not(.eyebrow),.section p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

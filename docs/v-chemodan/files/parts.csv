@@ -1,0 +1,24 @@
+﻿Код;STL;Количество;Стол;X на столе, мм;Y на столе, мм;Высота, мм
+K01;K01_R5.stl;1;R5_01_K1C_Body_H10.3mf;134,00;66,75;70,80
+H10;H10_R5.stl;1;R5_01_K1C_Body_H10.3mf;127,80;11,55;58,72
+G04;G04_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;38,61;125,32;10,26
+F01;F01_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;118,70;35,31;10,86
+G01;G01_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;40,65;29,82;10,98
+F02;F02_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;35,75;118,70;24,72
+F04;F04_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;38,44;121,98;6,81
+G03;G03_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;37,01;36,00;12,70
+F03;F03_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;38,70;118,08;16,00
+G02;G02_R5.stl;1;R5_02_K1C_Frames_Overlays.3mf;41,00;34,86;21,57
+K02;K02_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;134,00;57,96;10,96
+K03;K03_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;83,10;66,41;10,41
+K04;K04_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;106,60;64,00;12,60
+L01-B;L01-B_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;7,44;13,87;4,52
+L02-B;L02-B_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;8,16;23,22;13,02
+P01-B;P01-B_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,22;6,22;2,40
+P02-B;P02-B_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,53;33,24;6,49
+P03-B;P03-B_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,78;6,78;1,80
+L01-D;L01-D_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;7,44;13,87;4,52
+L02-D;L02-D_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;8,16;23,22;13,02
+P01-D;P01-D_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,22;6,22;2,40
+P02-D;P02-D_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,53;33,24;6,49
+P03-D;P03-D_R5.stl;1;R5_03_K1C_Panels_Latches_Flat.3mf;6,78;6,78;1,80

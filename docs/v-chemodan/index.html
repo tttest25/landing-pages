@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>в чемодан — пенал для свёрл и бит Metabo A90</title>
+  <meta name="description" content="История печатного пенала для чемодана Metabo. Интерактивная сборка, чертежи, 23 детали STL, три стола для K1C и исходники OpenSCAD.">
+  <link rel="icon" href="assets/case.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="top">
+<header class="wrap">
+  <a class="brand" href="#top"><img src="assets/case.svg" alt="" width="39" height="39">в чемодан</a>
+  <nav aria-label="Разделы сайта"><a href="#story">История</a><a href="#model">3D-модель</a><a href="#files">Файлы</a></nav>
+</header>
+<main>
+  <section class="wrap hero">
+    <div class="intro">
+      <p class="eyebrow">METABO A90 &nbsp; / &nbsp; R5</p>
+      <h1>в чемодан</h1>
+      <p class="lead">Пенал для свёрл и бит, который помещается в свободное место внутри чемодана Metabo.</p>
+      <div class="actions">
+        <a class="button" href="viewer.html?site=1#mechanics">Открыть в 3D <span aria-hidden="true">↗</span></a>
+        <a class="textlink" href="files/v-chemodan-R5.zip" download>Скачать комплект <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <figure class="photos">
+      <a id="photo-link" href="assets/open.webp"><img id="photo" width="1280" height="720" src="assets/open.webp" alt="Открытый белый пенал со свёрлами и битами на распечатанной сборочной схеме"></a>
+      <figcaption>
+        <span id="caption" aria-live="polite">Пенал с оснасткой</span>
+        <div class="switch" aria-label="Фотографии" role="group">
+          <button type="button" data-photo="open" aria-pressed="true">Открыт</button>
+          <button type="button" data-photo="closed" aria-pressed="false">Закрыт</button>
+        </div>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="wrap section" id="story">
+    <h2>Как всё поместилось</h2>
+    <div class="story">
+      <p>Проект начался с замера свободного места в чемодане. В узкий отсек нужно было уложить обычные и ступенчатые свёрла, биты и длинное сверло Ø10. Именно оно определило конструкцию пенала.</p>
+      <p>Для оснастки сделали четыре съёмные рамки. Сначала напечатали их отдельно, примерили инструмент и проверили петли. После примерки замкнули периметр рамок, усилили углы косынками и расширили опоры. Теперь верхняя накладка выходит вместе с ярусом.</p>
+      <p>Сверло Ø10 получило отдельный держатель. Достаточно открыть крышку, приподнять заднюю стенку на 3,4 мм и откинуть её вместе с крышкой. Сверло выходит вверх под своим углом, а все четыре рамки остаются внутри.</p>
+    </div>
+  </section>
+  <section id="model" class="model">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Three.js &nbsp; / &nbsp; WebGL 2</p>
+        <h2>Пенал в разборе</h2>
+        <p>Поверните сборку и выберите деталь, чтобы увидеть её обозначение и имя STL. В режиме «Сборка и петли» можно открыть крышку, заднюю стенку и переднюю панель.</p>
+        <div class="modes">
+          <a href="viewer.html?site=1#explode">Разнести детали <span>↗</span></a>
+          <a href="viewer.html?site=1#frames">Достать рамку <span>↗</span></a>
+          <a href="viewer.html?site=1#drill">Извлечь сверло Ø10 <span>↗</span></a>
+          <a href="viewer.html?site=1#bench">Рассмотреть рамку на столе <span>↗</span></a>
+        </div>
+      </div>
+      <a class="drawing" href="viewer.html?site=1#explode" aria-label="Открыть разнесённый вид в 3D">
+        <img src="assets/shell.png" alt="Корпус со стенками, крышкой и держателем Ø10">
+        <img src="assets/stack.png" alt="Ярусы F01–F04 и накладки G01–G04">
+      </a>
+    </div>
+  </section>
+  <section id="files" class="wrap section">
+    <div>
+      <h2>Файлы проекта</h2>
+      <p>В полном комплекте R5 есть инструкция, ведомость, модель для просмотра без интернета, три стола 3MF, 23 файла STL, исходники OpenSCAD и результаты проверок.</p>
+      <a class="button" download href="files/v-chemodan-R5.zip">Скачать всё · ZIP <span>↓</span></a>
+    </div>
+    <div class="downloads">
+      <a href="files/assembly.pdf">Печать и сборка <small>PDF · 6 листов ↗</small></a>
+      <a href="files/parts.csv" download>Ведомость деталей <small>CSV ↓</small></a>
+      <a href="viewer.html" download>Автономная 3D-модель <small>HTML ↓</small></a>
+      <a href="files/print-R5.zip" download>Для печати <small>STL + 3MF ↓</small></a>
+      <a href="files/cad-R5.zip" download>Исходники и проверки <small>OpenSCAD ↓</small></a>
+    </div>
+  </section>
+  <section class="wrap section print">
+    <div><h2>Печать на K1C</h2><p>Hyper PLA, сопло 0,4 мм, слой 0,20 мм. Откройте каждый стол отдельно в масштабе 100 %. В 3MF сохранена раскладка. Настройки слайсера указаны на листе 5 инструкции.</p></div>
+    <div>
+      <div class="downloads">
+        <a download href="files/R5_01_K1C_Body_H10.3mf">01 · Корпус и держатель Ø10 <small>3MF ↓</small></a>
+        <a download href="files/R5_02_K1C_Frames_Overlays.3mf">02 · Рамки и накладки <small>3MF ↓</small></a>
+        <a download href="files/R5_03_K1C_Panels_Latches_Flat.3mf">03 · Панели, замки и заглушки <small>3MF ↓</small></a>
+      </div>
+      <p>На <a href="files/plate-03.png">столе 03 Flat</a> передняя панель лежит петлями вверх. В предпросмотре проверьте поддержки под панелью K04, стержнями P02 и верхними щёками скоб L02.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>в чемодан &nbsp; / &nbsp; Metabo A90 · R5</span><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
