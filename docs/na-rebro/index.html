@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>На ребро — держатель сетевого оборудования · eam</title>
+  <meta name="description" content="Как мы поставили сетевое оборудование вертикально на полке. Десять версий держателя, примерка защёлки, интерактивная сборка и файлы для 3D-печати.">
+  <meta property="og:title" content="На ребро · Инженерный дневник eam">
+  <meta property="og:image" content="https://tttest25.github.io/landing-pages/na-rebro/assets/shelf.jpg">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/view.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+  <a class="brand" href="../"><b>eam</b><span>Инженерный дневник</span></a>
+  <nav aria-label="На странице"><a href="#story">История</a><a href="#model">3D-модель</a><a href="#print">Печать</a><a href="#files">Файлы ↓</a></nav>
+</div></header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <div class="tag">Мастерская &nbsp; / &nbsp; 20.12.2026</div>
+      <h1>На <em>ребро</em></h1>
+      <p class="lead">Как поставить два сетевых устройства вертикально на одной полке и оставить место для кабелей.</p>
+      <div class="actions"><a class="button" href="#model">Смотреть в 3D <span>↘</span></a><a href="./files/na-rebro-V10.zip" download>Скачать проект ↓</a></div>
+    </div>
+    <figure>
+      <a href="./assets/shelf.jpg"><img class="photo" width="1280" height="721" src="./assets/shelf.jpg" alt="На деревянной полке белый терминал стоит на одном модуле, чёрный сетевой прибор на двух"></a>
+      <figcaption><span>01 / 02</span> Три модуля на одной полке · <a href="#shelf">Общий вид ↘</a></figcaption>
+    </figure>
+  </section>
+  <dl class="wrap numbers">
+    <div><dt>Габариты модуля</dt><dd>100 × 32 × 53 <small>мм</small></dd></div>
+    <div><dt>Основание и стойки</dt><dd>5 <small>деталей</small></dd></div>
+    <div><dt>Шаг гнёзд</dt><dd>8 <small>мм</small></dd></div>
+    <div><dt>Проём без нагрузки</dt><dd>26,4–74,4 <small>мм</small></dd></div>
+  </dl>
+  <section id="story" class="wrap section">
+    <div class="tag">01 &nbsp; / &nbsp; Разработка</div>
+    <h2>Путь к защёлке</h2>
+    <p class="intro">Два замера определили конструкцию: около 28 мм у белого корпуса и 36,2 мм у чёрного. Чтобы обойтись одним типом основания, мы сделали стойки переставными. Больше всего пробников ушло на маленький крючок под площадкой.</p>
+    <div class="stories">
+      <article><img src="assets/v2.webp" alt="Вторая версия с высокими перемычками над основанием" loading="lazy"><div class="tag">V1 → V2</div><h3>Разделить лапку</h3><p>Сначала с каждой стороны стояла одна лапка шириной 8 мм. Для более широкого захвата её разделили на две полосы по 4 мм. Между ними оставили 16 мм: от края до края получилось 24 мм.</p></article>
+      <article><img src="assets/v4.webp" alt="Удлинённые ряды гнёзд и крючки на нижней стороне V4" loading="lazy"><div class="tag">V3 → V4</div><h3>Спрятать крепление</h3><p>Подняли основание с 9 до 15 мм, сохранив общую высоту. Перемычки над площадкой исчезли. Внутри разместили четыре ряда гнёзд, а треугольные окна оставили открытыми.</p></article>
+      <article><img src="assets/clip.webp" alt="На просвет видны оба крючка V7-B, вышедшие из калибра" loading="lazy"><div class="tag">V5 → V7</div><h3>Проверить догадку</h3><p>Первую вилку повредили при снятии. Следующие выходили слишком легко. Удлинили язычки на 0,6 мм. На просвет видно: крючки вышли полностью. Ширина по выступам и в гнезде, и снаружи — 6,42 мм. При тяге ощущался упор, затем срыв.</p></article>
+      <article><img src="assets/v10.webp" alt="Финальный модуль с замкнутой рамкой и четырьмя стойками" loading="lazy"><div class="tag">V8 → V10</div><h3>Добавить 0,2 мм</h3><p>Вернули короткую вилку и сделали обратный уклон. Когда увеличили каждый уступ с 0,60 до 0,80 мм, стойка V9 удержалась в среднем гнезде и снялась сжатием снизу. В V10 закрыли торцы основания, сохранив эту стойку.</p></article>
+    </div>
+    <p class="intro method">Модель писали в OpenCode на языке Sculta-Pipe. В Sculta проверили все 16 сочетаний положений двух пар стоек. Некоторые дают одинаковый проём со смещением корпуса вбок, поэтому разных размеров получилось семь. А вот понять, удержит ли крючок стойку, удалось только после печати.</p>
+  </section>
+  <section id="model" class="band"><div class="wrap split">
+    <div>
+      <div class="tag">02 &nbsp; / &nbsp; Конструкция</div>
+      <h2>Одна планка,<br>два корпуса</h2>
+      <p>Положения считают от центра. Обе стойки одной стороны переставляют вместе. На модели показан один модуль без нагрузки.</p>
+      <div class="switch" role="group" aria-label="Толщина устройства">
+        <button id="white" aria-pressed="true">Белый · 28 мм</button>
+        <button id="black" aria-pressed="false">Чёрный · 36,2 мм</button>
+      </div>
+      <p id="spec" aria-live="polite">Один модуль. Обе пары в первых гнёздах. Проём до установки — 26,4 мм.</p>
+      <div class="actions" id="controls" hidden><button id="explode" aria-pressed="false">Разнести детали</button><button id="reset">Сбросить вид</button></div>
+    </div>
+    <figure><div id="view"><img id="fallback" src="assets/white.png" alt="Сборка держателя V10, вид сверху и сбоку"></div>
+      <figcaption id="hint">Положение стоек для белого корпуса</figcaption>
+    </figure>
+  </div></section>
+  <section class="wrap section" id="print">
+    <div class="tag">03 &nbsp; / &nbsp; На принтере</div>
+    <h2>Сначала один крючок</h2>
+    <div class="split">
+      <div>
+        <p>Скачайте пробник: калибр с тремя отверстиями и одну стойку. Размеры гнёзд от скошенного угла: 5,3 × 4,2; <strong>5,4 × 4,3</strong>; 5,5 × 4,4 мм. Для основания выбрали среднее.</p>
+        <ol>
+          <li>Держите калибр на весу. Вставьте вилку в среднее гнездо, нажимая у основания стойки. Если идёт туго, остановитесь.</li>
+          <li>Проверьте, что оба выступа раскрылись. Слегка потяните: после небольшого хода должен появиться упор.</li>
+          <li>Для снятия прижмите стойку к площадке, сожмите оба язычка снизу и вытолкните. Рывок за верхушку может повредить вилку.</li>
+        </ol>
+        <a href="files/fit-V9.3mf" download>Скачать пробник 3MF ↓</a>
+      </div>
+      <figure><img class="photo" src="assets/failed.webp" alt="Неудачная печать: нити белого пластика на пластине с карбоновым рисунком" loading="lazy">
+        <figcaption>Неудачная печать комплекта. На столе остался клубок белых нитей.</figcaption>
+      </figure>
+    </div>
+    <div class="recipe">
+      <div><h3>Что изменили после сбоя</h3><p>На K1C очистили гладкую пластину PET с карбоновым рисунком и открыли крышку. Замедлили первый слой, подняли температуру стола с 50 до 55 °C и отключили боковой обдув. Печать прошла успешно. Какой из факторов оказался решающим, отдельно не проверяли.</p></div>
+      <dl>
+        <div><dt>Пластик · сопло · слой</dt><dd>Hyper PLA · 0,4 · 0,2 мм</dd></div>
+        <div><dt>Сопло / стол</dt><dd>220 / 55 °C</dd></div>
+        <div><dt>Первый слой / его заполнение</dt><dd>20 / 25 мм/с</dd></div>
+        <div><dt>Стенки / заполнение</dt><dd>4 / Gyroid 20%</dd></div>
+        <div><dt>Внешняя стенка</dt><dd>100 мм/с</dd></div>
+        <div><dt>Внешняя кайма / поддержки</dt><dd>5 мм / выкл.</dd></div>
+      </dl>
+    </div>
+    <figure id="shelf"><a href="assets/room.jpg"><img class="photo" width="1280" height="721" src="assets/room.jpg" loading="lazy" alt="Общий вид полки с установленными устройствами, питанием и подключёнными кабелями"></a>
+      <figcaption><span>02 / 02</span> Готовая установка. Кабели подключены сверху.</figcaption>
+    </figure>
+    <p class="intro">Основание печатайте решёткой на столе, стойки — плашмя. После остывания переверните рамку, вставьте стойки отгибами наружу. У чёрного прибора оба модуля должны смотреть в одну сторону. Проверьте устойчивость с кабелями, доступ к вентиляции и радиус изгиба оптики.</p>
+  </section>
+  <section id="files"><div class="wrap split">
+    <div><div class="tag">04 &nbsp; / &nbsp; Загрузки</div><h2>Собрать свой</h2>
+      <p>Один комплект — основание V10 и четыре одинаковые стойки V9. Для установки с фотографии нужны три комплекта. На другом принтере начните с пробника и своего профиля.</p>
+      <a class="button" href="./files/na-rebro-V10.zip" download>Весь проект · ZIP <span>↓</span></a>
+    </div>
+    <div class="downloads">
+      <a href="files/fit-V9.3mf" download>Калибр и стойка <span>3MF ↓</span></a>
+      <a href="files/module.3mf" download>Модуль без профиля <span>3MF ↓</span></a>
+      <a href="files/K1C.3mf" download>Creality Print · K1C · Hyper PLA <span>3MF ↓</span></a>
+      <a href="files/rail.3mf" download>Основание V10 <span>3MF ↓</span></a>
+      <a href="files/jaw.3mf" download>Стойка V9 <span>3MF ↓</span></a>
+      <a href="files/source.zip" download>Исходники Sculta <span>ZIP ↓</span></a>
+    </div>
+  </div></section>
+</main>
+<footer class="wrap bar"><a href="../">← Каталог проектов</a><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
