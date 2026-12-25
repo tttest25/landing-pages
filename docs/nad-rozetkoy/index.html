@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>Над розеткой — подставка для Tenda Nova MW6 · eam</title>
+  <meta name="description" content="Как мы подняли mesh-узел Tenda Nova MW6 с пола на печатную подставку. Первые примерки, интерактивная 3D-модель и фотографии установки.">
+  <meta property="og:title" content="Над розеткой · Инженерный дневник eam">
+  <meta property="og:image" content="https://tttest25.github.io/landing-pages/nad-rozetkoy/assets/cover.jpg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/view.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+  <a class="brand" href="../index.html"><b>eam</b><span>Инженерный дневник</span></a>
+  <nav aria-label="Разделы"><a href="#start">Примерка</a><a href="#model">3D-модель</a><a href="#result">Результат</a></nav>
+</div></header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <div class="tag">Мастерская &nbsp; / &nbsp; 25.12.2026</div>
+      <h1>Над <em>розеткой</em></h1>
+      <p class="lead">Белый куб Tenda Nova MW6 стоял на полу у двери. Хотелось поднять его к розетке, убрать провод с пола и оставить стену без отверстий.</p>
+      <div class="actions"><a class="button" href="#model">Смотреть в 3D <span>↘</span></a><a href="#result">Что получилось ↓</a></div>
+    </div>
+    <figure>
+      <a href="assets/before.webp"><img class="photo" src="assets/before.webp" alt="У двери на полу стоит узел Nova на пробной рамке. От розетки к нему спускается белый кабель."></a>
+      <figcaption><span>В начале</span> Куб в первой рамке, на полу. На адаптере — калибр.</figcaption>
+    </figure>
+  </section>
+  <dl class="wrap numbers">
+    <div><dt>Ребро куба</dt><dd>100 <small>мм</small></dd></div>
+    <div><dt>Масса узла MW6</dt><dd>410 <small>г</small></dd></div>
+    <div><dt>Высота боковины</dt><dd>198 <small>мм</small></dd></div>
+    <div><dt>Печатных деталей</dt><dd>6 <small>из Hyper PLA</small></dd></div>
+  </dl>
+  <section class="wrap section" id="start">
+    <div class="tag">01 &nbsp; / &nbsp; Исходные фотографии</div>
+    <h2>За что зацепиться?</h2>
+    <p class="intro">Рядом с дверью для полки оставалось совсем немного места. Зато прямо под будущей подставкой уже был штатный блок питания. Мы начали с двух вопросов: где его можно обхватить и на что будет опираться куб?</p>
+    <div class="stories">
+      <article><a href="assets/plug.webp"><img loading="lazy" src="assets/plug.webp" alt="Штатный адаптер в розетке, провод выходит сбоку"></a>
+        <div class="tag">Блок питания</div><h3>Оставить вилку на месте</h3>
+        <p>Корпус адаптера почти вплотную подходит к розетке. Для заднего зацепа места нет. Поэтому блок охватывают верхняя балка и нижняя губка. Между вилкой и розеткой пластика нет.</p></article>
+      <article><a href="assets/gauge.webp"><img loading="lazy" src="assets/gauge.webp" alt="Пробная белая рамка вокруг корпуса адаптера, вид сбоку"></a>
+        <div class="tag">Первая печать</div><h3>Проверить зазор</h3>
+        <p>В пробную рамку шириной 48 мм адаптер вошёл хорошо. По высоте осталось около 5–6 мм. В итоге расстояние между балкой и губкой регулируют два винта М3.</p></article>
+      <article><a href="assets/fit.webp"><img loading="lazy" src="assets/fit.webp" alt="Линейка у края первой поперечины под кубом"></a>
+        <div class="tag">Опора куба</div><h3>Утопить ножки</h3>
+        <p>Под ножки оставили гнёзда глубиной 2,5 мм. Куб опирается на сплошные участки днища. Между поперечинами остаётся место для разъёмов и кабеля.</p></article>
+    </div>
+  </section>
+  <section class="band" id="model"><div class="wrap split">
+    <div>
+      <div class="tag">02 &nbsp; / &nbsp; Модель Г4-07</div>
+      <h2>Шесть деталей <em>под кубом</em></h2>
+      <p>Две боковины с диагоналями, передняя и задняя поперечины, балка и губка. Нижние пятки упираются в стену. Торцы поперечин спрятаны за боковинами.</p>
+      <div id="controls" hidden>
+        <div class="switch" aria-label="Вид модели">
+          <button data-mode="all" aria-pressed="true">С кубом</button>
+          <button data-mode="stand" aria-pressed="false">Подставка</button>
+          <button data-mode="parts" aria-pressed="false">По деталям</button>
+        </div>
+        <p id="spec" aria-live="polite">Положение узла и адаптера показано схематично.</p>
+        <div class="actions"><button id="reset">Исходный вид ↺</button><button id="zoomIn" aria-label="Приблизить">+</button><button id="zoomOut" aria-label="Отдалить">−</button></div>
+      </div>
+    </div>
+    <figure>
+      <div id="view"><img id="fallback" src="assets/assembly.png" alt="Расчётная сборка подставки с блоком питания"></div>
+      <figcaption id="hint">Сборка в Sculta · <a href="assets/mw6.glb" download>Скачать модель GLB ↓</a></figcaption>
+    </figure>
+  </div></section>
+  <section class="wrap section" id="result">
+    <div class="tag">03 &nbsp; / &nbsp; После печати</div>
+    <h2>Пол у двери <em>свободен</em></h2>
+    <p class="intro">Первой напечатали переднюю поперечину с двумя короткими образцами углов. Когда стыки сошлись, поперечину оставили в сборке. Остальные пять деталей заняли ещё два стола Creality K1C.</p>
+    <div class="gallery">
+      <figure><a href="assets/installed.webp"><img src="assets/installed.webp" alt="Собранная белая подставка с Tenda Nova над плинтусом у двери"></a><figcaption><span>Общий вид</span> На верхней грани куба виден индикатор.</figcaption></figure>
+      <figure><a href="assets/front.webp"><img src="assets/front.webp" alt="Вид спереди на куб, провод и зажим адаптера под поперечиной"></a><figcaption><span>Спереди</span> Петля кабеля осталась под полкой. Канавка шириной 2,4 мм продолжает линию корпуса.</figcaption></figure>
+      <figure><a href="assets/side.webp"><img src="assets/side.webp" alt="Вид сбоку на диагональ и нижнюю пятку у стены"></a><figcaption><span>Сбоку</span> Через открытый треугольник виден провод. Нижняя пятка касается стены.</figcaption></figure>
+    </div>
+    <aside><strong>Об этой установке.</strong> На снимках — опытный экземпляр. Вес конструкции передаётся на адаптер и розетку. Долговременное удержание вилки, нагрев и деформацию пластика под нагрузкой мы не проверяли. Фотографии и модель показывают устройство подставки и не служат инструкцией по монтажу.</aside>
+  </section>
+</main>
+<footer><div class="wrap bar"><a href="../index.html">← Каталог проектов</a><a href="#top">К началу ↑</a></div></footer>
+<dialog aria-label="Просмотр фотографии"><button aria-label="Закрыть фотографию">Закрыть ×</button><img alt=""></dialog>
+</body>
+</html>
